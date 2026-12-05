@@ -1,0 +1,26 @@
+var searchData=
+[
+  ['block_5fid_0',['block_id',['../structbuffer__header.html#a709dbefd73b9f881619106db58b66fe1',1,'buffer_header']]],
+  ['block_5fid_5ft_1',['block_id_t',['../buffer__cache__types_8h.html#af9d8f9f0acc0c5f12e63dc2b61c13d57',1,'buffer_cache_types.h']]],
+  ['block_5fsize_2',['block_size',['../structbuffer__cache.html#ad7524613c3881d09bda0d270ede83779',1,'buffer_cache']]],
+  ['buffer_20cache_20management_20system_3',['Buffer Cache Management System',['../index.html',1,'']]],
+  ['buffer_5fcache_4',['buffer_cache',['../structbuffer__cache.html',1,'']]],
+  ['buffer_5fcache_2ec_5',['buffer_cache.c',['../buffer__cache_8c.html',1,'']]],
+  ['buffer_5fcache_2eh_6',['buffer_cache.h',['../buffer__cache_8h.html',1,'']]],
+  ['buffer_5fcache_5fdestroy_7',['buffer_cache_destroy',['../buffer__cache_8c.html#a9eda21b39e1442689fb80172693379ce',1,'buffer_cache_destroy(buffer_cache_t *cache):&#160;buffer_cache.c'],['../buffer__cache_8h.html#a9eda21b39e1442689fb80172693379ce',1,'buffer_cache_destroy(buffer_cache_t *cache):&#160;buffer_cache.c']]],
+  ['buffer_5fcache_5finit_8',['buffer_cache_init',['../buffer__cache_8c.html#a71b21693f502253c073e1bf192b6e703',1,'buffer_cache_init(size_t num_buffers, size_t num_buckets, size_t block_size):&#160;buffer_cache.c'],['../buffer__cache_8h.html#a71b21693f502253c073e1bf192b6e703',1,'buffer_cache_init(size_t num_buffers, size_t num_buckets, size_t block_size):&#160;buffer_cache.c']]],
+  ['buffer_5fcache_5finternals_2eh_9',['buffer_cache_internals.h',['../buffer__cache__internals_8h.html',1,'']]],
+  ['buffer_5fcache_5ft_10',['buffer_cache_t',['../buffer__cache__types_8h.html#a0219af436385c3f4f8cc0e340bfb5790',1,'buffer_cache_types.h']]],
+  ['buffer_5fcache_5ftypes_2eh_11',['buffer_cache_types.h',['../buffer__cache__types_8h.html',1,'']]],
+  ['buffer_5fclean_12',['BUFFER_CLEAN',['../buffer__cache__types_8h.html#a92cde3883296754514c45d17d9e26abbafb2de821b539fcfa2950e30fd1cc9a64',1,'buffer_cache_types.h']]],
+  ['buffer_5fdirty_13',['BUFFER_DIRTY',['../buffer__cache__types_8h.html#a92cde3883296754514c45d17d9e26abba9ea0749530e7b16baf92b2a83dd9e2b5',1,'buffer_cache_types.h']]],
+  ['buffer_5fflags_5ft_14',['buffer_flags_t',['../buffer__cache__types_8h.html#a92cde3883296754514c45d17d9e26abb',1,'buffer_cache_types.h']]],
+  ['buffer_5fflush_15',['buffer_flush',['../buffer__cache_8c.html#aa16a892488cc915e378e925f52f0a9c7',1,'buffer_flush(buffer_cache_t *cache, buffer_header_t *buf):&#160;buffer_cache.c'],['../buffer__cache_8h.html#aa16a892488cc915e378e925f52f0a9c7',1,'buffer_flush(buffer_cache_t *cache, buffer_header_t *buf):&#160;buffer_cache.c']]],
+  ['buffer_5fflush_5fall_16',['buffer_flush_all',['../buffer__cache_8c.html#a77fc13ed805bf75b34dea2f216058da9',1,'buffer_flush_all(buffer_cache_t *cache):&#160;buffer_cache.c'],['../buffer__cache_8h.html#a77fc13ed805bf75b34dea2f216058da9',1,'buffer_flush_all(buffer_cache_t *cache):&#160;buffer_cache.c']]],
+  ['buffer_5fheader_17',['buffer_header',['../structbuffer__header.html',1,'']]],
+  ['buffer_5fheader_5ft_18',['buffer_header_t',['../buffer__cache__types_8h.html#aa4d2dbfabdcee905e6f739c84a312079',1,'buffer_cache_types.h']]],
+  ['buffer_5fpinned_19',['BUFFER_PINNED',['../buffer__cache__types_8h.html#a92cde3883296754514c45d17d9e26abbadac0cf8a35633c5c05d7cf7f375658c6',1,'buffer_cache_types.h']]],
+  ['buffer_5fread_20',['buffer_read',['../buffer__cache_8c.html#af79541403fdf9d71263f47226a189c52',1,'buffer_read(buffer_cache_t *cache, file_id_t file_id, block_id_t block_id):&#160;buffer_cache.c'],['../buffer__cache_8h.html#af79541403fdf9d71263f47226a189c52',1,'buffer_read(buffer_cache_t *cache, file_id_t file_id, block_id_t block_id):&#160;buffer_cache.c']]],
+  ['buffer_5frelease_21',['buffer_release',['../buffer__cache_8c.html#a68629808d3e75444d944e4e0fd32c56a',1,'buffer_release(buffer_cache_t *cache, buffer_header_t *buf, bool dirty):&#160;buffer_cache.c'],['../buffer__cache_8h.html#a68629808d3e75444d944e4e0fd32c56a',1,'buffer_release(buffer_cache_t *cache, buffer_header_t *buf, bool dirty):&#160;buffer_cache.c']]],
+  ['buffer_5fvalid_22',['BUFFER_VALID',['../buffer__cache__types_8h.html#a92cde3883296754514c45d17d9e26abbab7b18409664caf35549856188e7d9373',1,'buffer_cache_types.h']]]
+];
